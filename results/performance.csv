@@ -1,0 +1,6 @@
+Image,CPU_Median_ms,GPU_Median_ms,Speedup
+image_1.jpg,77.898,0.681,114.35
+image_2.jpg,89.221,0.635,140.57
+image_3.jpg,76.262,0.616,123.82
+image_4.jpg,82.767,0.698,118.63
+image_5.jpg,47.835,0.496,96.5
